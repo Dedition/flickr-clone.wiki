@@ -28,3 +28,7 @@ The features that will be presented on this site will be:
 * Logged in users can UPDATE their album by removing or adding images
 * Logged in users can DELETE their album
 
+## AWS Upload
+
+* All images are saved in an AWS server.
+
